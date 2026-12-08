@@ -54,7 +54,7 @@ This paper uses these four datasets. The original source can be downloaded as fo
 
 In accordance with the license terms, we are distributing the mask annotations for **lerf-mask**. Please download them using the link below.
 
-- LERF-Mask : Coming Soon
+- [LERF-Mask](https://huggingface.co/datasets/Mobuk/MaRO-GS/tree/main)
 
 If the link does not work, please contact now0104@knu.ac.kr .
 
